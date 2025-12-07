@@ -1,0 +1,12 @@
+langchain
+langchain-mcp-adapters
+langchainhub
+aiohttp
+python-dotenv
+pydantic
+rich
+ipykernel
+langchain-google-genai
+langchain-community
+langchain-core
+langchain-classic
